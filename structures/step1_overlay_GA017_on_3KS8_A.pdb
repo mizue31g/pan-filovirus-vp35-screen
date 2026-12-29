@@ -1,0 +1,35 @@
+REMARK   1 GA017 crystal pose (4IBB Chain A 1DK) superposed onto 3KS8 Chain A (core CA RMSD 0.767 A)
+HETATM    1  CAC 1DK A 401     -23.866  12.927  -1.566  1.00  0.00           C
+HETATM    2  CBA 1DK A 401     -24.539  13.609  -2.726  1.00  0.00           C
+HETATM    3  CAP 1DK A 401     -24.612  12.963  -3.956  1.00  0.00           C
+HETATM    4  CAY 1DK A 401     -25.235  13.597  -5.021  1.00  0.00           C
+HETATM    5  CAA 1DK A 401     -25.324  12.923  -6.365  1.00  0.00           C
+HETATM    6  CAZ 1DK A 401     -25.787  14.880  -4.867  1.00  0.00           C
+HETATM    7  CAB 1DK A 401     -26.426  15.502  -6.009  1.00  0.00           C
+HETATM    8  CAQ 1DK A 401     -25.717  15.528  -3.641  1.00  0.00           C
+HETATM    9  CBE 1DK A 401     -25.091  14.898  -2.563  1.00  0.00           C
+HETATM   10  CBF 1DK A 401     -25.008  15.576  -1.227  1.00  0.00           C
+HETATM   11  CAX 1DK A 401     -24.216  16.750  -1.305  1.00  0.00           C
+HETATM   12  CAU 1DK A 401     -22.772  16.700  -1.818  1.00  0.00           C
+HETATM   13  OAE 1DK A 401     -22.045  15.776  -1.185  1.00  0.00           O
+HETATM   14  CBC 1DK A 401     -22.013  17.956  -2.106  1.00  0.00           C
+HETATM   15  CAK 1DK A 401     -22.627  19.193  -2.855  1.00  0.00           C
+HETATM   16  CAI 1DK A 401     -21.377  20.243  -2.965  1.00  0.00           C
+HETATM   17  CAJ 1DK A 401     -20.087  19.629  -2.350  1.00  0.00           C
+HETATM   18  SAS 1DK A 401     -20.426  18.095  -1.768  1.00  0.00           S
+HETATM   19  CAW 1DK A 401     -25.005  17.808  -0.835  1.00  0.00           C
+HETATM   20  OAG 1DK A 401     -24.642  19.066  -0.730  1.00  0.00           O
+HETATM   21  CAV 1DK A 401     -26.288  17.293  -0.475  1.00  0.00           C
+HETATM   22  OAF 1DK A 401     -27.326  18.015   0.021  1.00  0.00           O
+HETATM   23  NBG 1DK A 401     -26.318  15.964  -0.711  1.00  0.00           N
+HETATM   24  CBD 1DK A 401     -27.384  15.049  -0.367  1.00  0.00           C
+HETATM   25  CAO 1DK A 401     -27.144  14.026   0.563  1.00  0.00           C
+HETATM   26  CAM 1DK A 401     -28.159  13.133   0.891  1.00  0.00           C
+HETATM   27  CAN 1DK A 401     -28.621  15.174  -0.974  1.00  0.00           C
+HETATM   28  CAL 1DK A 401     -29.638  14.286  -0.641  1.00  0.00           C
+HETATM   29  CBB 1DK A 401     -29.407  13.269   0.278  1.00  0.00           C
+HETATM   30  CAR 1DK A 401     -30.543  12.347   0.618  1.00  0.00           C
+HETATM   31  CAT 1DK A 401     -31.631  13.039   1.418  1.00  0.00           C
+HETATM   32  OAH 1DK A 401     -32.762  13.235   0.908  1.00  0.00           O
+HETATM   33  OAD 1DK A 401     -31.396  13.445   2.574  1.00  0.00           O
+END

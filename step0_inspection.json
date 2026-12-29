@@ -1,0 +1,329 @@
+{
+  "generated_utc": "2026-12-19T08:21:27.932076+00:00",
+  "inputs": {
+    "4IBB.pdb": {
+      "path": "4IBB.pdb",
+      "sha256": "15ada97741666d6fc8eea85daddda532a235d118a2d58a544577ef36308cc102",
+      "download_url": "https://files.rcsb.org/download/4IBB.pdb",
+      "retrieved_utc": "2026-12-14T01:39:42.853523+00:00",
+      "retrieval_note": "already present locally"
+    },
+    "3KS8.pdb": {
+      "path": "3KS8.pdb",
+      "sha256": "364abfd5799af1d3ed60ce67727974e71a9c6f846da0d0354221d1fca30185ce",
+      "download_url": "https://files.rcsb.org/download/3KS8.pdb",
+      "retrieved_utc": "2026-12-19T08:21:21.306939+00:00",
+      "retrieval_note": "already present locally"
+    },
+    "lumacaftor_pose": {
+      "path": "step3_output/pose_CHEMBL2103870_EBOV_32.pdbqt",
+      "sha256": "29348079f2ba952c3dc3c3f4a91c26fa332a64441a201c1797aea59157c82bea",
+      "download_url": "local (earlier screen output, not downloaded)",
+      "retrieved_utc": "2026-12-15T17:28:46.802264+00:00",
+      "retrieval_note": "pre-existing docked pose from stage 2 screen (EBOV, exhaustiveness 32)"
+    }
+  },
+  "inspection": {
+    "4IBB.pdb": {
+      "chains_present": [
+        "A",
+        "B"
+      ],
+      "atom_chains": [
+        "A",
+        "B"
+      ],
+      "hetatm_chains": [
+        "A",
+        "B"
+      ],
+      "modelled_residues_per_chain_ATOM_only": {
+        "A": {
+          "chain_type": "protein",
+          "residue_count": 123,
+          "min_resseq": 218,
+          "max_resseq": 340,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 123,
+          "rna_nucleotide_count": 0,
+          "other_residue_names": []
+        },
+        "B": {
+          "chain_type": "protein",
+          "residue_count": 124,
+          "min_resseq": 217,
+          "max_resseq": 340,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 124,
+          "rna_nucleotide_count": 0,
+          "other_residue_names": []
+        }
+      },
+      "hetatm_residue_counts_total": {
+        "1DK": 2,
+        "HOH": 143
+      },
+      "hetatm_residue_counts_by_chain": {
+        "A": {
+          "1DK": 1,
+          "HOH": 72
+        },
+        "B": {
+          "1DK": 1,
+          "HOH": 71
+        }
+      },
+      "non_water_hetatm_details": [
+        {
+          "chain": "A",
+          "resseq": 401,
+          "icode": "",
+          "resname": "1DK",
+          "total_atoms": 33,
+          "altlocs": [
+            " "
+          ],
+          "heavy_atoms_altloc_blank_or_A": 33,
+          "element_counts_altloc_blank_or_A": {
+            "C": 26,
+            "N": 1,
+            "O": 5,
+            "S": 1
+          }
+        },
+        {
+          "chain": "B",
+          "resseq": 401,
+          "icode": "",
+          "resname": "1DK",
+          "total_atoms": 33,
+          "altlocs": [
+            " "
+          ],
+          "heavy_atoms_altloc_blank_or_A": 33,
+          "element_counts_altloc_blank_or_A": {
+            "C": 26,
+            "N": 1,
+            "O": 5,
+            "S": 1
+          }
+        }
+      ],
+      "altloc_values_present": {
+        "all": [
+          " ",
+          "A",
+          "B"
+        ],
+        "ATOM": [
+          " ",
+          "A",
+          "B"
+        ],
+        "HETATM": [
+          " "
+        ]
+      },
+      "nucleotide_counts_per_rna_chain": {},
+      "mse_residues": []
+    },
+    "3KS8.pdb": {
+      "chains_present": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "atom_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "hetatm_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "modelled_residues_per_chain_ATOM_only": {
+        "A": {
+          "chain_type": "protein",
+          "residue_count": 122,
+          "min_resseq": 208,
+          "max_resseq": 329,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 122,
+          "rna_nucleotide_count": 0,
+          "other_residue_names": []
+        },
+        "B": {
+          "chain_type": "protein",
+          "residue_count": 124,
+          "min_resseq": 206,
+          "max_resseq": 329,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 124,
+          "rna_nucleotide_count": 0,
+          "other_residue_names": []
+        },
+        "C": {
+          "chain_type": "protein",
+          "residue_count": 122,
+          "min_resseq": 208,
+          "max_resseq": 329,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 122,
+          "rna_nucleotide_count": 0,
+          "other_residue_names": []
+        },
+        "D": {
+          "chain_type": "protein",
+          "residue_count": 124,
+          "min_resseq": 206,
+          "max_resseq": 329,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 124,
+          "rna_nucleotide_count": 0,
+          "other_residue_names": []
+        },
+        "E": {
+          "chain_type": "rna",
+          "residue_count": 18,
+          "min_resseq": 1,
+          "max_resseq": 18,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 0,
+          "rna_nucleotide_count": 18,
+          "other_residue_names": []
+        },
+        "F": {
+          "chain_type": "rna",
+          "residue_count": 18,
+          "min_resseq": 1,
+          "max_resseq": 18,
+          "insertion_codes": [],
+          "internal_resseq_gaps": [],
+          "protein_residue_count": 0,
+          "rna_nucleotide_count": 18,
+          "other_residue_names": []
+        }
+      },
+      "hetatm_residue_counts_total": {
+        "HOH": 150
+      },
+      "hetatm_residue_counts_by_chain": {
+        "A": {
+          "HOH": 32
+        },
+        "B": {
+          "HOH": 30
+        },
+        "C": {
+          "HOH": 33
+        },
+        "D": {
+          "HOH": 35
+        },
+        "E": {
+          "HOH": 13
+        },
+        "F": {
+          "HOH": 7
+        }
+      },
+      "non_water_hetatm_details": [],
+      "altloc_values_present": {
+        "all": [
+          " "
+        ],
+        "ATOM": [
+          " "
+        ],
+        "HETATM": [
+          " "
+        ]
+      },
+      "nucleotide_counts_per_rna_chain": {
+        "E": {
+          "nucleotide_count": 18,
+          "min_resseq": 1,
+          "max_resseq": 18,
+          "base_composition": {
+            "A": 7,
+            "G": 11
+          }
+        },
+        "F": {
+          "nucleotide_count": 18,
+          "min_resseq": 1,
+          "max_resseq": 18,
+          "base_composition": {
+            "C": 11,
+            "U": 7
+          }
+        }
+      },
+      "mse_residues": []
+    },
+    "lumacaftor_pose": {
+      "model_count": 1,
+      "inspected_model": 1,
+      "model1_vina_score_kcal_mol": -8.775,
+      "model1_smiles_remark": "Cc1ccc(NC(=O)C2(c3ccc4c(c3)OC(F)(F)O4)CC2)nc1-c1cccc(C(=O)O)c1",
+      "pdbqt_type_to_element_table": {
+        "C": "C",
+        "A": "C",
+        "N": "N",
+        "NA": "N",
+        "O": "O",
+        "OA": "O",
+        "S": "S",
+        "SA": "S",
+        "F": "F",
+        "Cl": "Cl",
+        "Br": "Br",
+        "H": "H",
+        "HD": "H"
+      },
+      "model1_pdbqt_atom_type_counts": {
+        "A": 17,
+        "C": 7,
+        "F": 2,
+        "HD": 2,
+        "N": 1,
+        "NA": 1,
+        "OA": 5
+      },
+      "model1_element_composition_all": {
+        "C": 24,
+        "F": 2,
+        "H": 2,
+        "N": 2,
+        "O": 5
+      },
+      "model1_element_composition_heavy": {
+        "C": 24,
+        "F": 2,
+        "N": 2,
+        "O": 5
+      },
+      "model1_total_atom_count": 35,
+      "model1_heavy_atom_count": 33,
+      "model1_heavy_formula": "C24F2N2O5"
+    }
+  }
+}

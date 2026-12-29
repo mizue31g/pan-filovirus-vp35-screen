@@ -1,0 +1,956 @@
+[
+  {
+    "rank": "1",
+    "chembl_id": "CHEMBL608533",
+    "name": "MIDOSTAURIN",
+    "descriptors": {
+      "MW": 570.6,
+      "cLogP": 5.91,
+      "TPSA": 77.7
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "GLN241": 3.22,
+          "GLN244": 3.31,
+          "TYR229": 3.39,
+          "ASP302": 3.4,
+          "ILE297": 3.43,
+          "VAL245": 3.61,
+          "PRO304": 3.61,
+          "ILE295": 3.66,
+          "LYS248": 3.73,
+          "GLY236": 3.88
+        },
+        "n_contact_residues": 10,
+        "min_heavy_atom_distance_A": 3.22,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL608533_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "GLN233": 3.13,
+          "LYS237": 3.43,
+          "ALA210": 3.47,
+          "VAL234": 3.49,
+          "LYS211": 3.51,
+          "ALA214": 3.61,
+          "PRO282": 3.71,
+          "ILE284": 3.75
+        },
+        "n_contact_residues": 8,
+        "min_heavy_atom_distance_A": 3.13,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL608533_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "VAL295": 2.77,
+          "GLN245": 3.19,
+          "LYS249": 3.2,
+          "HIS297": 3.38,
+          "ILE296": 3.46,
+          "ALA222": 3.53,
+          "LYS252": 3.61,
+          "PRO294": 3.72,
+          "CYS248": 3.98
+        },
+        "n_contact_residues": 9,
+        "min_heavy_atom_distance_A": 2.77,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL608533_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "ILE283": 2.92,
+          "GLN233": 3.18,
+          "ALA210": 3.35,
+          "HIS285": 3.37,
+          "LYS237": 3.39,
+          "LYS240": 3.44,
+          "VAL284": 3.52,
+          "CYS236": 3.82,
+          "PRO282": 3.88
+        },
+        "n_contact_residues": 9,
+        "min_heavy_atom_distance_A": 2.92,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL608533_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      }
+    }
+  },
+  {
+    "rank": "2",
+    "chembl_id": "CHEMBL2397415",
+    "name": "ZAVEGEPANT",
+    "descriptors": {
+      "MW": 638.8,
+      "cLogP": 3.45,
+      "TPSA": 120.7
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "GLN241": 2.95,
+          "ARG225": 3.04,
+          "VAL294": 3.17,
+          "LYS222": 3.21,
+          "GLN244": 3.36,
+          "ILE295": 3.52,
+          "ASP302": 3.56,
+          "ALA221": 3.58,
+          "LYS251": 3.6,
+          "LYS248": 3.66,
+          "ILE297": 3.74,
+          "PRO293": 3.82
+        },
+        "n_contact_residues": 12,
+        "min_heavy_atom_distance_A": 2.95,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2397415_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 47
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "THR291": 3.21,
+          "PRO282": 3.3,
+          "GLN233": 3.32,
+          "VAL283": 3.38,
+          "LYS211": 3.39,
+          "LYS237": 3.44,
+          "ASN225": 3.53,
+          "PRO293": 3.55,
+          "ALA210": 3.57,
+          "ALA214": 3.77,
+          "ILE284": 3.77,
+          "ILE230": 3.78,
+          "VAL286": 3.89,
+          "VAL234": 3.92
+        },
+        "n_contact_residues": 14,
+        "min_heavy_atom_distance_A": 3.21,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2397415_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 47
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "TYR230": 3.0,
+          "GLN242": 3.27,
+          "GLN245": 3.33,
+          "ILE296": 3.49,
+          "PRO305": 3.5,
+          "GLY237": 3.51,
+          "ASP303": 3.52,
+          "ARG299": 3.53,
+          "ILE298": 3.63,
+          "VAL246": 3.69,
+          "LYS249": 3.75,
+          "PRO294": 3.87,
+          "HIS297": 3.94,
+          "PHE236": 3.97
+        },
+        "n_contact_residues": 14,
+        "min_heavy_atom_distance_A": 3.0,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2397415_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 47
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "LYS211": 3.19,
+          "GLN233": 3.2,
+          "LYS237": 3.29,
+          "GLN230": 3.3,
+          "ILE238": 3.38,
+          "PRO282": 3.41,
+          "ASP241": 3.44,
+          "LYS214": 3.49,
+          "VAL284": 3.52,
+          "ALA210": 3.62,
+          "ASN242": 3.63,
+          "VAL234": 3.69
+        },
+        "n_contact_residues": 12,
+        "min_heavy_atom_distance_A": 3.19,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2397415_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 47
+      }
+    }
+  },
+  {
+    "rank": "3",
+    "chembl_id": "CHEMBL1732",
+    "name": "DIHYDROERGOTAMINE",
+    "descriptors": {
+      "MW": 583.7,
+      "cLogP": 2.08,
+      "TPSA": 118.2
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "GLN244": 2.8,
+          "GLN241": 3.15,
+          "ASP302": 3.37,
+          "PHE235": 3.57,
+          "VAL245": 3.58,
+          "LYS248": 3.63,
+          "PRO293": 3.65,
+          "TYR229": 3.66,
+          "PRO304": 3.73,
+          "ILE295": 3.87,
+          "ARG225": 3.95
+        },
+        "n_contact_residues": 11,
+        "min_heavy_atom_distance_A": 2.8,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL1732_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "SER209": 3.03,
+          "GLN233": 3.12,
+          "LYS211": 3.13,
+          "TYR240": 3.2,
+          "LYS237": 3.37,
+          "LYS241": 3.62,
+          "ALA210": 3.68,
+          "VAL234": 3.7,
+          "ILE284": 3.84
+        },
+        "n_contact_residues": 9,
+        "min_heavy_atom_distance_A": 3.03,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL1732_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "TYR230": 2.7,
+          "GLN245": 2.86,
+          "GLN242": 3.23,
+          "ARG226": 3.45,
+          "PHE329": 3.46,
+          "ILE296": 3.51,
+          "PHE236": 3.62,
+          "LYS249": 3.67,
+          "PRO305": 3.68,
+          "ASP303": 3.76
+        },
+        "n_contact_residues": 10,
+        "min_heavy_atom_distance_A": 2.7,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL1732_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "GLN233": 3.12,
+          "PRO282": 3.17,
+          "LYS237": 3.25,
+          "LYS240": 3.44,
+          "LYS211": 3.47,
+          "ILE238": 3.51,
+          "VAL234": 3.7,
+          "ILE283": 3.83,
+          "LYS214": 3.87
+        },
+        "n_contact_residues": 9,
+        "min_heavy_atom_distance_A": 3.12,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL1732_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      }
+    }
+  },
+  {
+    "rank": "4",
+    "chembl_id": "CHEMBL255863",
+    "name": "NILOTINIB",
+    "descriptors": {
+      "MW": 529.5,
+      "cLogP": 6.36,
+      "TPSA": 97.6
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "ILE295": 2.79,
+          "GLN241": 2.82,
+          "ASP302": 2.82,
+          "LYS248": 2.98,
+          "VAL245": 2.99,
+          "TYR229": 3.19,
+          "GLN244": 3.25,
+          "GLY236": 3.51,
+          "HIS240": 3.59,
+          "PRO304": 3.69,
+          "PHE235": 3.7,
+          "ARG225": 3.79,
+          "PRO293": 3.85
+        },
+        "n_contact_residues": 13,
+        "min_heavy_atom_distance_A": 2.79,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL255863_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 39
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "ASN225": 3.06,
+          "GLN233": 3.07,
+          "PRO293": 3.29,
+          "VAL234": 3.4,
+          "ILE230": 3.42,
+          "ARG285": 3.47,
+          "VAL286": 3.5,
+          "LYS237": 3.51,
+          "LYS211": 3.54,
+          "ALA214": 3.56,
+          "ALA210": 3.64,
+          "ILE284": 3.64,
+          "THR291": 3.77
+        },
+        "n_contact_residues": 13,
+        "min_heavy_atom_distance_A": 3.06,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL255863_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 39
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "ILE298": 2.7,
+          "ASP303": 2.85,
+          "GLN242": 3.14,
+          "PHE329": 3.14,
+          "ILE304": 3.23,
+          "ILE296": 3.3,
+          "ARG226": 3.36,
+          "LYS249": 3.39,
+          "ALA222": 3.42,
+          "VAL246": 3.46,
+          "GLN245": 3.52,
+          "PRO305": 3.56,
+          "CYS248": 3.68,
+          "PHE236": 3.72,
+          "LYS223": 3.93,
+          "PRO294": 3.98
+        },
+        "n_contact_residues": 16,
+        "min_heavy_atom_distance_A": 2.7,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL255863_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 39
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "GLN233": 3.05,
+          "GLN230": 3.06,
+          "PRO282": 3.24,
+          "ASP291": 3.29,
+          "LYS237": 3.36,
+          "ALA210": 3.46,
+          "VAL284": 3.46,
+          "GLY225": 3.59,
+          "PRO293": 3.63,
+          "PHE224": 3.68,
+          "CYS236": 3.73,
+          "TYR218": 3.76,
+          "LYS214": 3.83
+        },
+        "n_contact_residues": 13,
+        "min_heavy_atom_distance_A": 3.05,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL255863_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 39
+      }
+    }
+  },
+  {
+    "rank": "5",
+    "chembl_id": "CHEMBL4173394",
+    "name": "BRILLIANT BLUE G",
+    "descriptors": {
+      "MW": 831.0,
+      "cLogP": 8.96,
+      "TPSA": 141.9
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "TYR229": 2.71,
+          "VAL294": 2.87,
+          "GLN244": 3.02,
+          "ASP302": 3.04,
+          "ARG225": 3.11,
+          "GLN241": 3.14,
+          "LYS248": 3.23,
+          "PHE328": 3.29,
+          "LEU249": 3.49,
+          "ALA291": 3.51,
+          "ILE295": 3.53,
+          "PRO293": 3.63,
+          "ILE297": 3.63,
+          "PRO304": 3.74,
+          "ILE303": 3.77,
+          "PHE235": 3.79,
+          "ALA221": 3.89
+        },
+        "n_contact_residues": 17,
+        "min_heavy_atom_distance_A": 2.71,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL4173394_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 59
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "GLN233": 2.84,
+          "VAL234": 2.89,
+          "LYS211": 2.9,
+          "PRO282": 2.93,
+          "ASN225": 3.3,
+          "LYS237": 3.32,
+          "ALA210": 3.36,
+          "ILE284": 3.37,
+          "ILE230": 3.41,
+          "ILE238": 3.47,
+          "ALA214": 3.5,
+          "TYR317": 3.55,
+          "LEU215": 3.62,
+          "LYS241": 3.66
+        },
+        "n_contact_residues": 14,
+        "min_heavy_atom_distance_A": 2.84,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL4173394_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 59
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "PRO293": 2.99,
+          "ALA292": 3.05,
+          "LEU250": 3.14,
+          "ALA222": 3.33,
+          "HIS297": 3.34,
+          "ASP303": 3.38,
+          "LYS223": 3.4,
+          "ARG226": 3.4,
+          "GLN242": 3.42,
+          "GLN245": 3.42,
+          "LYS252": 3.43,
+          "PRO294": 3.43,
+          "ILE298": 3.48,
+          "VAL295": 3.49,
+          "ILE296": 3.64,
+          "LYS249": 3.71,
+          "SER221": 3.88
+        },
+        "n_contact_residues": 17,
+        "min_heavy_atom_distance_A": 2.99,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL4173394_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 59
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "LYS211": 2.97,
+          "ALA210": 3.04,
+          "SER280": 3.13,
+          "LYS240": 3.14,
+          "GLN233": 3.17,
+          "GLN230": 3.24,
+          "ASP291": 3.27,
+          "VAL284": 3.28,
+          "PRO281": 3.3,
+          "PRO282": 3.37,
+          "SER209": 3.39,
+          "LYS237": 3.47,
+          "ILE283": 3.53,
+          "LYS214": 3.69,
+          "VAL234": 3.82,
+          "CYS236": 3.82,
+          "ILE238": 3.95
+        },
+        "n_contact_residues": 17,
+        "min_heavy_atom_distance_A": 2.97,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL4173394_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 59
+      }
+    }
+  },
+  {
+    "rank": "6",
+    "chembl_id": "CHEMBL442",
+    "name": "ERGOTAMINE",
+    "descriptors": {
+      "MW": 581.7,
+      "cLogP": 1.99,
+      "TPSA": 118.2
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "GLN244": 2.75,
+          "ARG225": 2.89,
+          "VAL294": 2.99,
+          "VAL245": 3.2,
+          "ILE295": 3.49,
+          "GLN241": 3.54,
+          "LYS248": 3.56,
+          "LYS251": 3.59,
+          "PRO293": 3.66,
+          "ALA221": 3.97
+        },
+        "n_contact_residues": 10,
+        "min_heavy_atom_distance_A": 2.75,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL442_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "VAL280": 2.99,
+          "VAL283": 2.99,
+          "LYS237": 3.09,
+          "ILE284": 3.36,
+          "PRO282": 3.37,
+          "GLN233": 3.4,
+          "VAL279": 3.47,
+          "VAL234": 3.5,
+          "ILE238": 3.6,
+          "ARG285": 3.63
+        },
+        "n_contact_residues": 10,
+        "min_heavy_atom_distance_A": 2.99,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL442_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "ARG226": 2.93,
+          "VAL295": 2.96,
+          "LYS249": 3.19,
+          "GLN245": 3.21,
+          "PRO294": 3.3,
+          "LYS252": 3.35,
+          "ILE296": 3.46,
+          "ALA222": 3.5,
+          "LYS223": 3.58,
+          "ASP253": 3.64,
+          "CYS248": 3.67,
+          "LEU250": 3.67,
+          "VAL246": 3.8
+        },
+        "n_contact_residues": 13,
+        "min_heavy_atom_distance_A": 2.93,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL442_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "GLN230": 2.96,
+          "ALA210": 2.97,
+          "GLN233": 3.01,
+          "PHE224": 3.1,
+          "TYR218": 3.2,
+          "ASP291": 3.36,
+          "CYS236": 3.37,
+          "HIS229": 3.48,
+          "PRO293": 3.48,
+          "LYS214": 3.55,
+          "LYS237": 3.61,
+          "GLY225": 3.76,
+          "LYS211": 3.89
+        },
+        "n_contact_residues": 13,
+        "min_heavy_atom_distance_A": 2.96,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL442_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      }
+    }
+  },
+  {
+    "rank": "7",
+    "chembl_id": "CHEMBL2105755",
+    "name": "NALDEMEDINE",
+    "descriptors": {
+      "MW": 570.6,
+      "cLogP": 3.48,
+      "TPSA": 141.2
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "ARG225": 3.08,
+          "LYS248": 3.23,
+          "GLN241": 3.3,
+          "CYS247": 3.34,
+          "GLN244": 3.44,
+          "ILE295": 3.45,
+          "ALA221": 3.47,
+          "PHE328": 3.51,
+          "LYS251": 3.66,
+          "LYS222": 3.67,
+          "PRO293": 3.75,
+          "VAL245": 3.87
+        },
+        "n_contact_residues": 12,
+        "min_heavy_atom_distance_A": 3.08,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2105755_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 42
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "GLN233": 2.84,
+          "ALA210": 2.99,
+          "PRO282": 3.19,
+          "LYS237": 3.3,
+          "VAL234": 3.38,
+          "TYR240": 3.4,
+          "VAL279": 3.6,
+          "ILE238": 3.65,
+          "VAL280": 3.7,
+          "LYS211": 3.73,
+          "ILE284": 3.83,
+          "LYS241": 3.84,
+          "ALA214": 3.9
+        },
+        "n_contact_residues": 13,
+        "min_heavy_atom_distance_A": 2.84,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2105755_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 42
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "GLN245": 2.91,
+          "GLN242": 3.12,
+          "LYS223": 3.17,
+          "ARG226": 3.27,
+          "ALA222": 3.29,
+          "LYS249": 3.61,
+          "CYS248": 3.62,
+          "PHE329": 3.64,
+          "PRO305": 3.66,
+          "TYR230": 3.73,
+          "ILE296": 3.73,
+          "VAL246": 3.78,
+          "PRO294": 3.79,
+          "ASP303": 3.89
+        },
+        "n_contact_residues": 14,
+        "min_heavy_atom_distance_A": 2.91,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2105755_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 42
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "GLN233": 2.81,
+          "ILE283": 2.94,
+          "GLN230": 3.13,
+          "PRO282": 3.15,
+          "VAL284": 3.17,
+          "TYR218": 3.33,
+          "PRO293": 3.37,
+          "LYS237": 3.42,
+          "PHE224": 3.52,
+          "GLY225": 3.52,
+          "HIS229": 3.75
+        },
+        "n_contact_residues": 11,
+        "min_heavy_atom_distance_A": 2.81,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2105755_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 42
+      }
+    }
+  },
+  {
+    "rank": "8",
+    "chembl_id": "CHEMBL2364638",
+    "name": "UBROGEPANT",
+    "descriptors": {
+      "MW": 549.6,
+      "cLogP": 3.53,
+      "TPSA": 104.3
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "LYS222": 2.83,
+          "ALA221": 3.01,
+          "SER220": 3.04,
+          "ARG225": 3.14,
+          "GLN244": 3.26,
+          "ILE295": 3.49,
+          "LYS248": 3.53,
+          "VAL245": 3.59,
+          "LYS251": 3.59,
+          "GLN241": 3.62,
+          "PRO293": 3.64
+        },
+        "n_contact_residues": 11,
+        "min_heavy_atom_distance_A": 2.83,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2364638_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 40
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "ASN225": 2.94,
+          "PRO293": 3.2,
+          "ALA210": 3.3,
+          "THR291": 3.4,
+          "GLN233": 3.42,
+          "ILE230": 3.48,
+          "ILE284": 3.48,
+          "VAL286": 3.5,
+          "ARG285": 3.52,
+          "LYS237": 3.53,
+          "LYS211": 3.69,
+          "VAL234": 3.74
+        },
+        "n_contact_residues": 12,
+        "min_heavy_atom_distance_A": 2.94,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2364638_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 40
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "GLN245": 2.87,
+          "ARG226": 3.1,
+          "GLN242": 3.14,
+          "LYS223": 3.28,
+          "ILE296": 3.3,
+          "ALA222": 3.44,
+          "LYS249": 3.45,
+          "PRO305": 3.47,
+          "ASP303": 3.56,
+          "PHE329": 3.86,
+          "ILE298": 3.92
+        },
+        "n_contact_residues": 11,
+        "min_heavy_atom_distance_A": 2.87,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2364638_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 40
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "GLN233": 2.91,
+          "LYS237": 3.08,
+          "CYS236": 3.4,
+          "ALA210": 3.45,
+          "TYR218": 3.48,
+          "PHE224": 3.54,
+          "VAL234": 3.72,
+          "LYS214": 3.74,
+          "GLU215": 3.76,
+          "PRO282": 3.86
+        },
+        "n_contact_residues": 10,
+        "min_heavy_atom_distance_A": 2.91,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2364638_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 40
+      }
+    }
+  },
+  {
+    "rank": "9",
+    "chembl_id": "CHEMBL3991065",
+    "name": "ATOGEPANT",
+    "descriptors": {
+      "MW": 603.5,
+      "cLogP": 3.95,
+      "TPSA": 104.3
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "LYS222": 2.84,
+          "VAL245": 2.95,
+          "ALA221": 3.03,
+          "SER220": 3.06,
+          "GLN244": 3.14,
+          "ARG225": 3.18,
+          "LYS248": 3.2,
+          "ILE295": 3.35,
+          "GLN241": 3.48,
+          "LYS251": 3.63,
+          "PRO293": 3.76
+        },
+        "n_contact_residues": 11,
+        "min_heavy_atom_distance_A": 2.84,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL3991065_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "SER209": 3.12,
+          "TYR240": 3.19,
+          "LYS211": 3.23,
+          "GLN233": 3.24,
+          "LYS237": 3.3,
+          "LYS241": 3.32,
+          "ALA210": 3.39,
+          "ILE284": 3.45,
+          "ILE230": 3.5
+        },
+        "n_contact_residues": 9,
+        "min_heavy_atom_distance_A": 3.12,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL3991065_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "GLN245": 2.83,
+          "ILE298": 3.02,
+          "ARG226": 3.09,
+          "HIS297": 3.18,
+          "GLN242": 3.23,
+          "PRO305": 3.25,
+          "ILE296": 3.31,
+          "LYS223": 3.35,
+          "ALA222": 3.38,
+          "LYS249": 3.41,
+          "ASP303": 3.54
+        },
+        "n_contact_residues": 11,
+        "min_heavy_atom_distance_A": 2.83,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL3991065_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "GLN233": 2.87,
+          "HIS285": 2.99,
+          "LYS211": 3.13,
+          "ASP291": 3.13,
+          "ILE286": 3.15,
+          "GLN230": 3.17,
+          "LYS214": 3.19,
+          "VAL284": 3.28,
+          "PRO293": 3.3,
+          "ALA210": 3.37,
+          "LYS237": 3.67,
+          "LYS240": 3.96
+        },
+        "n_contact_residues": 12,
+        "min_heavy_atom_distance_A": 2.87,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL3991065_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 43
+      }
+    }
+  },
+  {
+    "rank": "10",
+    "chembl_id": "CHEMBL2103870",
+    "name": "LUMACAFTOR",
+    "descriptors": {
+      "MW": 452.4,
+      "cLogP": 4.75,
+      "TPSA": 97.8
+    },
+    "receptors": {
+      "EBOV": {
+        "contacts_within_4A": {
+          "VAL294": 2.91,
+          "TYR229": 3.11,
+          "LYS248": 3.21,
+          "GLN241": 3.28,
+          "ASP302": 3.34,
+          "GLN244": 3.38,
+          "PRO293": 3.47,
+          "GLY236": 3.49,
+          "VAL245": 3.49,
+          "ILE295": 3.55,
+          "PRO304": 3.66,
+          "PHE328": 3.69,
+          "PHE235": 4.0
+        },
+        "n_contact_residues": 13,
+        "min_heavy_atom_distance_A": 2.91,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2103870_EBOV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 33
+      },
+      "MARV": {
+        "contacts_within_4A": {
+          "LYS211": 2.77,
+          "GLN233": 2.92,
+          "LEU215": 3.17,
+          "ILE284": 3.31,
+          "LYS237": 3.41,
+          "ALA214": 3.5,
+          "VAL234": 3.54,
+          "PHE218": 3.55,
+          "ILE230": 3.59,
+          "PRO282": 3.73,
+          "ALA210": 3.82
+        },
+        "n_contact_residues": 11,
+        "min_heavy_atom_distance_A": 2.77,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2103870_MARV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 33
+      },
+      "BDBV": {
+        "contacts_within_4A": {
+          "ILE296": 3.06,
+          "GLN245": 3.07,
+          "LYS249": 3.09,
+          "VAL246": 3.25,
+          "GLN242": 3.26,
+          "TYR230": 3.36,
+          "CYS248": 3.39,
+          "PHE236": 3.4,
+          "ARG226": 3.69,
+          "PRO294": 3.81
+        },
+        "n_contact_residues": 10,
+        "min_heavy_atom_distance_A": 3.06,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2103870_BDBV_32.pdbqt",
+        "ligand_heavy_atoms_in_pose": 33
+      },
+      "SUDV": {
+        "contacts_within_4A": {
+          "GLN230": 2.81,
+          "TYR218": 2.88,
+          "GLN233": 3.06,
+          "VAL284": 3.13,
+          "LYS237": 3.44,
+          "LYS214": 3.46,
+          "VAL234": 3.69,
+          "PRO282": 3.7,
+          "LYS211": 3.75,
+          "ALA210": 3.82
+        },
+        "n_contact_residues": 10,
+        "min_heavy_atom_distance_A": 2.81,
+        "clash_flag": false,
+        "pose_file": "pose_CHEMBL2103870_SUDV_8.pdbqt",
+        "ligand_heavy_atoms_in_pose": 33
+      }
+    }
+  }
+]

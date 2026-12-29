@@ -1,0 +1,111 @@
+{
+  "alignment_rmsd_marv_to_ebov": 1.11,
+  "alignment_pairs_marv": 122,
+  "alignment_rmsd_bdbv_to_ebov": 0.8,
+  "alignment_pairs_bdbv": 123,
+  "control_count": 17,
+  "scores": [
+    {
+      "compound": "4IBB_1DK",
+      "EBOV": -6.526,
+      "MARV": -6.209,
+      "BDBV": -6.335
+    },
+    {
+      "compound": "4IBC_12G",
+      "EBOV": -6.886,
+      "MARV": -5.983,
+      "BDBV": -6.447
+    },
+    {
+      "compound": "4IBD_1DL",
+      "EBOV": -6.803,
+      "MARV": -6.637,
+      "BDBV": -6.007
+    },
+    {
+      "compound": "4IBE_11Y",
+      "EBOV": -6.783,
+      "MARV": -6.704,
+      "BDBV": -6.087
+    },
+    {
+      "compound": "4IBF_1D5",
+      "EBOV": -6.288,
+      "MARV": -5.801,
+      "BDBV": -5.853
+    },
+    {
+      "compound": "4IBG_1D6",
+      "EBOV": -6.96,
+      "MARV": -6.413,
+      "BDBV": -6.575
+    },
+    {
+      "compound": "4IBI_1D8",
+      "EBOV": -7.91,
+      "MARV": -6.849,
+      "BDBV": -7.191
+    },
+    {
+      "compound": "4IBJ_1D9",
+      "EBOV": -7.202,
+      "MARV": -7.168,
+      "BDBV": -6.918
+    },
+    {
+      "compound": "4IBK_1DE",
+      "EBOV": -7.461,
+      "MARV": -6.023,
+      "BDBV": -6.477
+    },
+    {
+      "compound": "favipiravir",
+      "EBOV": -4.28,
+      "MARV": -4.12,
+      "BDBV": -4.395
+    },
+    {
+      "compound": "galidesivir",
+      "EBOV": -5.468,
+      "MARV": -5.05,
+      "BDBV": -5.091
+    },
+    {
+      "compound": "remdesivir",
+      "EBOV": -7.408,
+      "MARV": -6.729,
+      "BDBV": -5.753
+    },
+    {
+      "compound": "Kudzuisoflavone_A",
+      "EBOV": -8.52,
+      "MARV": -8.203,
+      "BDBV": -7.812
+    },
+    {
+      "compound": "Miquelianin",
+      "EBOV": -6.64,
+      "MARV": -6.719,
+      "BDBV": -5.777
+    },
+    {
+      "compound": "Rutin",
+      "EBOV": -6.976,
+      "MARV": -6.098,
+      "BDBV": -6.363
+    },
+    {
+      "compound": "Protopseudohypericin",
+      "EBOV": -7.827,
+      "MARV": -7.366,
+      "BDBV": -7.33
+    },
+    {
+      "compound": "myricetin",
+      "EBOV": -5.657,
+      "MARV": -6.116,
+      "BDBV": -5.707
+    }
+  ]
+}

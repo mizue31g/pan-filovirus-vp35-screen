@@ -1,0 +1,26 @@
+{
+  "rmsd_angstrom": 0.81,
+  "pass_criterion_rmsd_le_2.0": true,
+  "ga017_docking_score_kcal_mol": -6.53,
+  "pocket_residues_within_5A": [
+    "GLN241",
+    "LYS251",
+    "ALA221",
+    "GLN244",
+    "ASP302",
+    "VAL294",
+    "LYS248",
+    "ILE297",
+    "ILE295",
+    "VAL245",
+    "PHE328",
+    "PRO293",
+    "LYS222",
+    "CYS247",
+    "PRO304",
+    "ILE303"
+  ],
+  "alphafold_accession": "B8XCM8",
+  "alphafold_organism": "Bundibugyo virus",
+  "alphafold_mean_plddt_ca": 71.9
+}

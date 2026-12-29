@@ -1,0 +1,89 @@
+{
+  "frozen_utc": "2026-12-19T08:25:00+00:00",
+  "source_inspection": "step0_inspection.json",
+  "inputs": {
+    "4IBB.pdb": {
+      "path": "4IBB.pdb",
+      "sha256": "15ada97741666d6fc8eea85daddda532a235d118a2d58a544577ef36308cc102",
+      "download_url": "https://files.rcsb.org/download/4IBB.pdb",
+      "chains_present": ["A", "B"],
+      "chain_A": {
+        "min_resseq": 218,
+        "max_resseq": 340,
+        "residue_count": 123,
+        "forbidden_tag_range": [212, 214]
+      },
+      "chain_B": {
+        "min_resseq": 217,
+        "max_resseq": 340,
+        "residue_count": 124
+      },
+      "ga017_chain_A": {
+        "resname": "1DK",
+        "resseq": 401,
+        "heavy_atom_count": 33,
+        "element_counts_heavy": {
+          "C": 26,
+          "N": 1,
+          "O": 5,
+          "S": 1
+        }
+      },
+      "mse_count": 0
+    },
+    "3KS8.pdb": {
+      "path": "3KS8.pdb",
+      "sha256": "364abfd5799af1d3ed60ce67727974e71a9c6f846da0d0354221d1fca30185ce",
+      "download_url": "https://files.rcsb.org/download/3KS8.pdb",
+      "chains_present": ["A", "B", "C", "D", "E", "F"],
+      "protein_chains": ["A", "B", "C", "D"],
+      "rna_chains": ["E", "F"],
+      "biological_assembly_protomers": ["A", "B"],
+      "biological_assembly_rna": ["E", "F"],
+      "chain_A": {
+        "min_resseq": 208,
+        "max_resseq": 329,
+        "residue_count": 122,
+        "forbidden_tag_range": [146, 159]
+      },
+      "chain_B": {
+        "min_resseq": 206,
+        "max_resseq": 329,
+        "residue_count": 124,
+        "forbidden_tag_range": [146, 159]
+      },
+      "chain_E_nucleotide_count": 18,
+      "chain_F_nucleotide_count": 18,
+      "mse_count": 0
+    },
+    "lumacaftor_pose": {
+      "path": "step3_output/pose_CHEMBL2103870_EBOV_32.pdbqt",
+      "sha256": "29348079f2ba952c3dc3c3f4a91c26fa332a64441a201c1797aea59157c82bea",
+      "model_count": 1,
+      "vina_score_kcal_mol": -8.775,
+      "heavy_atom_count": 33,
+      "element_counts_heavy": {
+        "C": 24,
+        "F": 2,
+        "N": 2,
+        "O": 5
+      },
+      "heavy_formula": "C24F2N2O5"
+    }
+  },
+  "known_ebov_to_reston_cbp_offset": {
+    "305": {"ebov_aa": "R", "reston_resseq": 294, "reston_aa": "R"},
+    "309": {"ebov_aa": "K", "reston_resseq": 298, "reston_aa": "K"},
+    "312": {"ebov_aa": "R", "reston_resseq": 301, "reston_aa": "R"}
+  },
+  "ebov_ga017_pocket_residues": [
+    "ALA221", "LYS222", "GLN241", "GLN244", "VAL245", "CYS247",
+    "LYS248", "LYS251", "PRO293", "VAL294", "ILE295", "ILE297",
+    "ASP302", "ILE303", "PRO304", "PHE328"
+  ],
+  "prior_screen_reference": {
+    "ga017_redocking_rmsd_A": 0.81,
+    "source_path": "filovirus-vp35-route-b-procedure.md",
+    "note": "Quoted from earlier screen; not re-verified in this pipeline."
+  }
+}

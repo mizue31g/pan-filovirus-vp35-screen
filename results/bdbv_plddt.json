@@ -1,0 +1,131 @@
+{
+  "model": "AF-B8XCM8-F1 (Bundibugyo ebolavirus VP35)",
+  "method": "CA B-factor = pLDDT; IID = BDBV residues aligned to EBOV 4IBB chain A by Bio.Align blastp global alignment, same as step2_controls.py; pocket = BDBV equivalents of the 16 EBOV residues within 5 A of GA017 (Step 1)",
+  "aligned_pairs": 123,
+  "whole_model": {
+    "n": 341,
+    "mean": 71.9,
+    "median": 79.9,
+    "min": 24.5,
+    "max": 96.6,
+    "frac_ge_90": 0.317,
+    "frac_70_to_90": 0.337,
+    "frac_50_to_70": 0.147,
+    "frac_lt_50": 0.199
+  },
+  "iid_aligned_to_ebov": {
+    "n": 123,
+    "mean": 91.3,
+    "median": 92.6,
+    "min": 59.6,
+    "max": 96.6,
+    "frac_ge_90": 0.683,
+    "frac_70_to_90": 0.309,
+    "frac_50_to_70": 0.008,
+    "frac_lt_50": 0.0
+  },
+  "rest_not_aligned": {
+    "n": 218,
+    "mean": 61.0,
+    "median": 68.1,
+    "min": 24.5,
+    "max": 93.8,
+    "frac_ge_90": 0.11,
+    "frac_70_to_90": 0.353,
+    "frac_50_to_70": 0.225,
+    "frac_lt_50": 0.312
+  },
+  "pocket_residues": [
+    {
+      "ebov": "GLN241",
+      "bdbv": "GLN242",
+      "plddt": 94.2
+    },
+    {
+      "ebov": "LYS251",
+      "bdbv": "LYS252",
+      "plddt": 90.6
+    },
+    {
+      "ebov": "ALA221",
+      "bdbv": "ALA222",
+      "plddt": 85.7
+    },
+    {
+      "ebov": "GLN244",
+      "bdbv": "GLN245",
+      "plddt": 94.8
+    },
+    {
+      "ebov": "ASP302",
+      "bdbv": "ASP303",
+      "plddt": 88.1
+    },
+    {
+      "ebov": "VAL294",
+      "bdbv": "VAL295",
+      "plddt": 94.1
+    },
+    {
+      "ebov": "LYS248",
+      "bdbv": "LYS249",
+      "plddt": 93.1
+    },
+    {
+      "ebov": "ILE297",
+      "bdbv": "ILE298",
+      "plddt": 91.8
+    },
+    {
+      "ebov": "ILE295",
+      "bdbv": "ILE296",
+      "plddt": 92.8
+    },
+    {
+      "ebov": "VAL245",
+      "bdbv": "VAL246",
+      "plddt": 94.8
+    },
+    {
+      "ebov": "PHE328",
+      "bdbv": "PHE329",
+      "plddt": 94.8
+    },
+    {
+      "ebov": "PRO293",
+      "bdbv": "PRO294",
+      "plddt": 94.9
+    },
+    {
+      "ebov": "LYS222",
+      "bdbv": "LYS223",
+      "plddt": 86.4
+    },
+    {
+      "ebov": "CYS247",
+      "bdbv": "CYS248",
+      "plddt": 94.2
+    },
+    {
+      "ebov": "PRO304",
+      "bdbv": "PRO305",
+      "plddt": 88.8
+    },
+    {
+      "ebov": "ILE303",
+      "bdbv": "ILE304",
+      "plddt": 89.2
+    }
+  ],
+  "pocket_summary": {
+    "n": 16,
+    "mean": 91.8,
+    "median": 92.9,
+    "min": 85.7,
+    "max": 94.9,
+    "frac_ge_90": 0.688,
+    "frac_70_to_90": 0.312,
+    "frac_50_to_70": 0.0,
+    "frac_lt_50": 0.0
+  }
+}

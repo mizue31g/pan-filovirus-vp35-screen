@@ -1,0 +1,35 @@
+REMARK   1 Lumacaftor docked pose (4IBB Chain A frame) superposed onto 3KS8 Chain B (core CA RMSD 0.916 A)
+HETATM    1  C1  LUM L   1       9.655 -16.791   2.335  1.00  0.00           C
+HETATM    2  C2  LUM L   1      10.454 -15.649   2.891  1.00  0.00           C
+HETATM    3  C3  LUM L   1      11.733 -15.392   2.386  1.00  0.00           C
+HETATM    4  C4  LUM L   1      12.484 -14.333   2.888  1.00  0.00           C
+HETATM    5  C5  LUM L   1      11.940 -13.552   3.891  1.00  0.00           C
+HETATM    6  N6  LUM L   1      10.714 -13.780   4.404  1.00  0.00           N
+HETATM    7  C7  LUM L   1       9.989 -14.823   3.920  1.00  0.00           C
+HETATM    8  C8  LUM L   1       8.684 -14.990   4.576  1.00  0.00           C
+HETATM    9  C9  LUM L   1       7.670 -14.032   4.395  1.00  0.00           C
+HETATM   10  C10 LUM L   1       8.422 -16.086   5.417  1.00  0.00           C
+HETATM   11  C11 LUM L   1       6.427 -14.172   5.013  1.00  0.00           C
+HETATM   12  C12 LUM L   1       7.176 -16.231   6.041  1.00  0.00           C
+HETATM   13  C13 LUM L   1       6.178 -15.271   5.835  1.00  0.00           C
+HETATM   14  C14 LUM L   1       6.871 -17.378   6.930  1.00  0.00           C
+HETATM   15  O15 LUM L   1       5.972 -18.183   6.773  1.00  0.00           O
+HETATM   16  O16 LUM L   1       7.711 -17.466   7.976  1.00  0.00           O
+HETATM   17  N18 LUM L   1      12.586 -12.467   4.479  1.00  0.00           N
+HETATM   18  C19 LUM L   1      13.644 -12.474   5.349  1.00  0.00           C
+HETATM   19  O20 LUM L   1      14.248 -13.446   5.782  1.00  0.00           O
+HETATM   20  C22 LUM L   1      14.053 -11.086   5.790  1.00  0.00           C
+HETATM   21  C23 LUM L   1      13.172 -10.404   6.836  1.00  0.00           C
+HETATM   22  C24 LUM L   1      14.523 -10.901   7.233  1.00  0.00           C
+HETATM   23  C25 LUM L   1      14.656 -10.200   4.703  1.00  0.00           C
+HETATM   24  C26 LUM L   1      16.032  -9.856   4.705  1.00  0.00           C
+HETATM   25  C27 LUM L   1      13.858  -9.719   3.645  1.00  0.00           C
+HETATM   26  C28 LUM L   1      16.599  -9.057   3.705  1.00  0.00           C
+HETATM   27  C29 LUM L   1      14.436  -8.930   2.672  1.00  0.00           C
+HETATM   28  C30 LUM L   1      15.772  -8.609   2.702  1.00  0.00           C
+HETATM   29  O31 LUM L   1      13.794  -8.395   1.600  1.00  0.00           O
+HETATM   30  O32 LUM L   1      16.144  -7.827   1.654  1.00  0.00           O
+HETATM   31  C33 LUM L   1      14.886  -7.705   0.977  1.00  0.00           C
+HETATM   32  F34 LUM L   1      14.570  -6.389   0.890  1.00  0.00           F
+HETATM   33  F35 LUM L   1      15.028  -8.175  -0.287  1.00  0.00           F
+END

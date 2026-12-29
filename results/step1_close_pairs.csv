@@ -1,0 +1,2 @@
+protomer,ligand_or_src,target_group,src_atom,src_element,tgt_atom,tgt_element,distance_A,vdw_sum_A,is_severe_overlap
+4IBB_orig,GA017,4IBB_ChainB_asymmetric_unit,A:1DK401:CAB,C,B:HIS296:NE2,N,3.9362,3.25,False
