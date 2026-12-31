@@ -10,6 +10,7 @@ Usage:
   .venv/bin/python step7_sensitivity_and_sudv_stage2.py
 """
 
+import time
 import csv
 import json
 import os
@@ -77,12 +78,28 @@ def load_box_centers():
     return centers
 
 
+SMILES_CACHE_PATH = OUT_DIR / "smiles_cache.json"
+
 def fetch_smiles_from_chembl(chembl_id: str) -> str:
-    """Fetch canonical SMILES from ChEMBL REST API for a given ChEMBL ID."""
+    """Fetch canonical SMILES from ChEMBL REST API with local cache and retry."""
+    cache = json.loads(SMILES_CACHE_PATH.read_text()) if SMILES_CACHE_PATH.exists() else {}
+    if chembl_id in cache:
+        return cache[chembl_id]
+
     url = f"https://www.ebi.ac.uk/chembl/api/data/molecule/{chembl_id}.json"
-    with urllib.request.urlopen(url, timeout=15) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    return data["molecule_structures"]["canonical_smiles"]
+    for attempt in range(1, 4):
+        try:
+            with urllib.request.urlopen(url, timeout=30) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            smi = data["molecule_structures"]["canonical_smiles"]
+            cache[chembl_id] = smi
+            SMILES_CACHE_PATH.write_text(json.dumps(cache, indent=2))
+            return smi
+        except Exception as e:
+            if attempt == 3:
+                raise
+            print(f"  [WARN] ChEMBL fetch failed for {chembl_id} (attempt {attempt}/3): {e}. Retrying...")
+            time.sleep(3 * attempt)
 
 def protonate_smiles_ph74(smiles: str) -> tuple[str, str]:
     """
@@ -274,7 +291,7 @@ def main():
         "rank": 0,
         "chembl_id": "GA017_1DK",
         "name": "GA017 (Positive Control)",
-        "smiles": "OC(=O)c1cc(O)c2c(c1)sc1ccccc12",  # Verify against local ga017 if needed
+        "smiles": "Cc1cc(C)c(cc1C)[C@H]2N(C(=O)C(=C2C(=O)c3sccc3)O)c4ccc(CC(O)=O)cc4",
         "EBOV": -6.53, "MARV": -6.22, "BDBV": -6.34, "SUDV": -6.52,
     }
     targets = [ga017_entry] + top10

@@ -1,0 +1,783 @@
+{
+  "config": {
+    "max_iters": 200,
+    "exhaustiveness": 8,
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "box_center": [
+      1.637,
+      21.039,
+      1.327
+    ],
+    "box_size": 22
+  },
+  "part1_matched_ph74": [
+    {
+      "rank": 0,
+      "chembl_id": "GA017_1DK",
+      "name": "GA017 (Positive Control)",
+      "heavy_atoms": 33,
+      "q_neutral": 0,
+      "q_ph74": -1,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -6.913,
+        "MARV": -6.739,
+        "BDBV": -6.641,
+        "SUDV": -6.82
+      },
+      "ph74": {
+        "EBOV": -6.862,
+        "MARV": -6.946,
+        "BDBV": -6.454,
+        "SUDV": -6.928
+      },
+      "delta": {
+        "EBOV": 0.051,
+        "MARV": -0.207,
+        "BDBV": 0.187,
+        "SUDV": -0.108
+      },
+      "mean_neutral": -6.778,
+      "mean_ph74": -6.797,
+      "all_pass_top10_thresh_ph74": false
+    },
+    {
+      "rank": 1,
+      "chembl_id": "CHEMBL608533",
+      "name": "MIDOSTAURIN",
+      "heavy_atoms": 43,
+      "q_neutral": 0,
+      "q_ph74": 0,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -9.255,
+        "MARV": -8.187,
+        "BDBV": -8.335,
+        "SUDV": -7.501
+      },
+      "ph74": {
+        "EBOV": -9.255,
+        "MARV": -8.187,
+        "BDBV": -8.335,
+        "SUDV": -7.501
+      },
+      "delta": {
+        "EBOV": 0.0,
+        "MARV": 0.0,
+        "BDBV": 0.0,
+        "SUDV": 0.0
+      },
+      "mean_neutral": -8.319,
+      "mean_ph74": -8.319,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 2,
+      "chembl_id": "CHEMBL2397415",
+      "name": "ZAVEGEPANT",
+      "heavy_atoms": 47,
+      "q_neutral": 0,
+      "q_ph74": 2,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.868,
+        "MARV": -7.997,
+        "BDBV": -7.788,
+        "SUDV": -8.289
+      },
+      "ph74": {
+        "EBOV": -8.826,
+        "MARV": -8.506,
+        "BDBV": -8.154,
+        "SUDV": -7.949
+      },
+      "delta": {
+        "EBOV": 0.042,
+        "MARV": -0.509,
+        "BDBV": -0.366,
+        "SUDV": 0.34
+      },
+      "mean_neutral": -8.236,
+      "mean_ph74": -8.359,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 3,
+      "chembl_id": "CHEMBL1732",
+      "name": "DIHYDROERGOTAMINE",
+      "heavy_atoms": 43,
+      "q_neutral": 0,
+      "q_ph74": 1,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.588,
+        "MARV": -8.163,
+        "BDBV": -7.763,
+        "SUDV": -8.499
+      },
+      "ph74": {
+        "EBOV": -8.911,
+        "MARV": -7.829,
+        "BDBV": -7.87,
+        "SUDV": -7.976
+      },
+      "delta": {
+        "EBOV": -0.323,
+        "MARV": 0.334,
+        "BDBV": -0.107,
+        "SUDV": 0.523
+      },
+      "mean_neutral": -8.253,
+      "mean_ph74": -8.146,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 4,
+      "chembl_id": "CHEMBL255863",
+      "name": "NILOTINIB",
+      "heavy_atoms": 39,
+      "q_neutral": 0,
+      "q_ph74": 1,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.044,
+        "MARV": -8.749,
+        "BDBV": -8.108,
+        "SUDV": -7.944
+      },
+      "ph74": {
+        "EBOV": -8.198,
+        "MARV": -8.442,
+        "BDBV": -8.293,
+        "SUDV": -7.943
+      },
+      "delta": {
+        "EBOV": -0.154,
+        "MARV": 0.307,
+        "BDBV": -0.185,
+        "SUDV": 0.001
+      },
+      "mean_neutral": -8.211,
+      "mean_ph74": -8.219,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 5,
+      "chembl_id": "CHEMBL4173394",
+      "name": "BRILLIANT BLUE G",
+      "heavy_atoms": 59,
+      "q_neutral": 0,
+      "q_ph74": 1,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.3,
+        "MARV": -7.784,
+        "BDBV": -8.057,
+        "SUDV": -7.996
+      },
+      "ph74": {
+        "EBOV": -8.06,
+        "MARV": -8.041,
+        "BDBV": -7.985,
+        "SUDV": -7.523
+      },
+      "delta": {
+        "EBOV": 0.24,
+        "MARV": -0.257,
+        "BDBV": 0.072,
+        "SUDV": 0.473
+      },
+      "mean_neutral": -8.034,
+      "mean_ph74": -7.902,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 6,
+      "chembl_id": "CHEMBL442",
+      "name": "ERGOTAMINE",
+      "heavy_atoms": 43,
+      "q_neutral": 0,
+      "q_ph74": 1,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -9.346,
+        "MARV": -7.88,
+        "BDBV": -8.425,
+        "SUDV": -8.412
+      },
+      "ph74": {
+        "EBOV": -8.245,
+        "MARV": -7.663,
+        "BDBV": -7.593,
+        "SUDV": -7.73
+      },
+      "delta": {
+        "EBOV": 1.101,
+        "MARV": 0.217,
+        "BDBV": 0.832,
+        "SUDV": 0.682
+      },
+      "mean_neutral": -8.516,
+      "mean_ph74": -7.808,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 7,
+      "chembl_id": "CHEMBL2105755",
+      "name": "NALDEMEDINE",
+      "heavy_atoms": 42,
+      "q_neutral": 0,
+      "q_ph74": 1,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.262,
+        "MARV": -8.662,
+        "BDBV": -8.238,
+        "SUDV": -7.979
+      },
+      "ph74": {
+        "EBOV": -8.534,
+        "MARV": -8.543,
+        "BDBV": -8.003,
+        "SUDV": -8.136
+      },
+      "delta": {
+        "EBOV": -0.272,
+        "MARV": 0.119,
+        "BDBV": 0.235,
+        "SUDV": -0.157
+      },
+      "mean_neutral": -8.285,
+      "mean_ph74": -8.304,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 8,
+      "chembl_id": "CHEMBL2364638",
+      "name": "UBROGEPANT",
+      "heavy_atoms": 40,
+      "q_neutral": 0,
+      "q_ph74": 0,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.638,
+        "MARV": -7.775,
+        "BDBV": -7.633,
+        "SUDV": -7.543
+      },
+      "ph74": {
+        "EBOV": -8.638,
+        "MARV": -7.775,
+        "BDBV": -7.633,
+        "SUDV": -7.543
+      },
+      "delta": {
+        "EBOV": 0.0,
+        "MARV": 0.0,
+        "BDBV": 0.0,
+        "SUDV": 0.0
+      },
+      "mean_neutral": -7.897,
+      "mean_ph74": -7.897,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 9,
+      "chembl_id": "CHEMBL3991065",
+      "name": "ATOGEPANT",
+      "heavy_atoms": 43,
+      "q_neutral": 0,
+      "q_ph74": 0,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.497,
+        "MARV": -7.799,
+        "BDBV": -7.672,
+        "SUDV": -7.603
+      },
+      "ph74": {
+        "EBOV": -8.497,
+        "MARV": -7.799,
+        "BDBV": -7.672,
+        "SUDV": -7.603
+      },
+      "delta": {
+        "EBOV": 0.0,
+        "MARV": 0.0,
+        "BDBV": 0.0,
+        "SUDV": 0.0
+      },
+      "mean_neutral": -7.893,
+      "mean_ph74": -7.893,
+      "all_pass_top10_thresh_ph74": true
+    },
+    {
+      "rank": 10,
+      "chembl_id": "CHEMBL2103870",
+      "name": "LUMACAFTOR",
+      "heavy_atoms": 33,
+      "q_neutral": 0,
+      "q_ph74": -1,
+      "method": "rdkit_smarts_pH7.4",
+      "neutral": {
+        "EBOV": -8.766,
+        "MARV": -8.203,
+        "BDBV": -7.594,
+        "SUDV": -8.225
+      },
+      "ph74": {
+        "EBOV": -8.751,
+        "MARV": -8.026,
+        "BDBV": -7.572,
+        "SUDV": -8.39
+      },
+      "delta": {
+        "EBOV": 0.015,
+        "MARV": 0.177,
+        "BDBV": 0.022,
+        "SUDV": -0.165
+      },
+      "mean_neutral": -8.197,
+      "mean_ph74": -8.185,
+      "all_pass_top10_thresh_ph74": true
+    }
+  ],
+  "part2_5seed_stability": [
+    {
+      "stage1_rank": 1,
+      "chembl_id": "CHEMBL608533",
+      "name": "MIDOSTAURIN",
+      "per_species": {
+        "EBOV": {
+          "mean": -9.261,
+          "sd": 0.012,
+          "min": -9.277,
+          "max": -9.247
+        },
+        "MARV": {
+          "mean": -8.155,
+          "sd": 0.044,
+          "min": -8.193,
+          "max": -8.082
+        },
+        "BDBV": {
+          "mean": -8.335,
+          "sd": 0.005,
+          "min": -8.343,
+          "max": -8.329
+        },
+        "SUDV": {
+          "mean": -7.837,
+          "sd": 0.207,
+          "min": -8.012,
+          "max": -7.501
+        }
+      },
+      "four_species_mean": -8.397,
+      "four_species_sd": 0.047,
+      "mean_score_rank_min": 2,
+      "mean_score_rank_max": 2,
+      "mean_score_ranks_by_seed": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 2,
+      "chembl_id": "CHEMBL2397415",
+      "name": "ZAVEGEPANT",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.884,
+          "sd": 0.022,
+          "min": -8.92,
+          "max": -8.866
+        },
+        "MARV": {
+          "mean": -8.03,
+          "sd": 0.024,
+          "min": -8.052,
+          "max": -7.997
+        },
+        "BDBV": {
+          "mean": -8.17,
+          "sd": 0.377,
+          "min": -8.553,
+          "max": -7.788
+        },
+        "SUDV": {
+          "mean": -8.155,
+          "sd": 0.137,
+          "min": -8.313,
+          "max": -8.03
+        }
+      },
+      "four_species_mean": -8.31,
+      "four_species_sd": 0.076,
+      "mean_score_rank_min": 3,
+      "mean_score_rank_max": 6,
+      "mean_score_ranks_by_seed": [
+        5,
+        6,
+        3,
+        3,
+        3
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 3,
+      "chembl_id": "CHEMBL1732",
+      "name": "DIHYDROERGOTAMINE",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.587,
+          "sd": 0.006,
+          "min": -8.591,
+          "max": -8.576
+        },
+        "MARV": {
+          "mean": -8.177,
+          "sd": 0.013,
+          "min": -8.191,
+          "max": -8.163
+        },
+        "BDBV": {
+          "mean": -7.812,
+          "sd": 0.029,
+          "min": -7.837,
+          "max": -7.763
+        },
+        "SUDV": {
+          "mean": -8.508,
+          "sd": 0.027,
+          "min": -8.542,
+          "max": -8.48
+        }
+      },
+      "four_species_mean": -8.271,
+      "four_species_sd": 0.013,
+      "mean_score_rank_min": 3,
+      "mean_score_rank_max": 5,
+      "mean_score_ranks_by_seed": [
+        4,
+        3,
+        4,
+        5,
+        5
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 4,
+      "chembl_id": "CHEMBL255863",
+      "name": "NILOTINIB",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.14,
+          "sd": 0.086,
+          "min": -8.269,
+          "max": -8.044
+        },
+        "MARV": {
+          "mean": -8.714,
+          "sd": 0.037,
+          "min": -8.749,
+          "max": -8.67
+        },
+        "BDBV": {
+          "mean": -8.049,
+          "sd": 0.06,
+          "min": -8.108,
+          "max": -7.967
+        },
+        "SUDV": {
+          "mean": -7.895,
+          "sd": 0.068,
+          "min": -7.958,
+          "max": -7.797
+        }
+      },
+      "four_species_mean": -8.2,
+      "four_species_sd": 0.031,
+      "mean_score_rank_min": 5,
+      "mean_score_rank_max": 6,
+      "mean_score_ranks_by_seed": [
+        6,
+        5,
+        6,
+        6,
+        6
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 5,
+      "chembl_id": "CHEMBL4173394",
+      "name": "BRILLIANT BLUE G",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.306,
+          "sd": 0.135,
+          "min": -8.5,
+          "max": -8.13
+        },
+        "MARV": {
+          "mean": -7.722,
+          "sd": 0.117,
+          "min": -7.808,
+          "max": -7.526
+        },
+        "BDBV": {
+          "mean": -8.154,
+          "sd": 0.063,
+          "min": -8.208,
+          "max": -8.057
+        },
+        "SUDV": {
+          "mean": -8.02,
+          "sd": 0.077,
+          "min": -8.139,
+          "max": -7.937
+        }
+      },
+      "four_species_mean": -8.05,
+      "four_species_sd": 0.019,
+      "mean_score_rank_min": 8,
+      "mean_score_rank_max": 8,
+      "mean_score_ranks_by_seed": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 6,
+      "chembl_id": "CHEMBL442",
+      "name": "ERGOTAMINE",
+      "per_species": {
+        "EBOV": {
+          "mean": -9.345,
+          "sd": 0.005,
+          "min": -9.35,
+          "max": -9.337
+        },
+        "MARV": {
+          "mean": -7.873,
+          "sd": 0.018,
+          "min": -7.888,
+          "max": -7.848
+        },
+        "BDBV": {
+          "mean": -8.415,
+          "sd": 0.027,
+          "min": -8.443,
+          "max": -8.37
+        },
+        "SUDV": {
+          "mean": -8.393,
+          "sd": 0.02,
+          "min": -8.416,
+          "max": -8.373
+        }
+      },
+      "four_species_mean": -8.507,
+      "four_species_sd": 0.012,
+      "mean_score_rank_min": 1,
+      "mean_score_rank_max": 1,
+      "mean_score_ranks_by_seed": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 7,
+      "chembl_id": "CHEMBL2105755",
+      "name": "NALDEMEDINE",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.263,
+          "sd": 0.006,
+          "min": -8.268,
+          "max": -8.254
+        },
+        "MARV": {
+          "mean": -8.644,
+          "sd": 0.017,
+          "min": -8.662,
+          "max": -8.624
+        },
+        "BDBV": {
+          "mean": -8.235,
+          "sd": 0.007,
+          "min": -8.244,
+          "max": -8.227
+        },
+        "SUDV": {
+          "mean": -7.963,
+          "sd": 0.02,
+          "min": -7.98,
+          "max": -7.932
+        }
+      },
+      "four_species_mean": -8.276,
+      "four_species_sd": 0.008,
+      "mean_score_rank_min": 3,
+      "mean_score_rank_max": 5,
+      "mean_score_ranks_by_seed": [
+        3,
+        4,
+        5,
+        4,
+        4
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 8,
+      "chembl_id": "CHEMBL2364638",
+      "name": "UBROGEPANT",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.642,
+          "sd": 0.004,
+          "min": -8.648,
+          "max": -8.638
+        },
+        "MARV": {
+          "mean": -7.774,
+          "sd": 0.01,
+          "min": -7.786,
+          "max": -7.758
+        },
+        "BDBV": {
+          "mean": -7.642,
+          "sd": 0.035,
+          "min": -7.693,
+          "max": -7.606
+        },
+        "SUDV": {
+          "mean": -7.549,
+          "sd": 0.046,
+          "min": -7.628,
+          "max": -7.51
+        }
+      },
+      "four_species_mean": -7.902,
+      "four_species_sd": 0.016,
+      "mean_score_rank_min": 9,
+      "mean_score_rank_max": 10,
+      "mean_score_ranks_by_seed": [
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 9,
+      "chembl_id": "CHEMBL3991065",
+      "name": "ATOGEPANT",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.491,
+          "sd": 0.006,
+          "min": -8.497,
+          "max": -8.483
+        },
+        "MARV": {
+          "mean": -7.799,
+          "sd": 0.011,
+          "min": -7.814,
+          "max": -7.782
+        },
+        "BDBV": {
+          "mean": -7.668,
+          "sd": 0.009,
+          "min": -7.682,
+          "max": -7.658
+        },
+        "SUDV": {
+          "mean": -7.592,
+          "sd": 0.018,
+          "min": -7.612,
+          "max": -7.564
+        }
+      },
+      "four_species_mean": -7.888,
+      "four_species_sd": 0.008,
+      "mean_score_rank_min": 9,
+      "mean_score_rank_max": 10,
+      "mean_score_ranks_by_seed": [
+        10,
+        9,
+        10,
+        10,
+        10
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    },
+    {
+      "stage1_rank": 10,
+      "chembl_id": "CHEMBL2103870",
+      "name": "LUMACAFTOR",
+      "per_species": {
+        "EBOV": {
+          "mean": -8.761,
+          "sd": 0.004,
+          "min": -8.766,
+          "max": -8.758
+        },
+        "MARV": {
+          "mean": -8.201,
+          "sd": 0.062,
+          "min": -8.261,
+          "max": -8.112
+        },
+        "BDBV": {
+          "mean": -7.556,
+          "sd": 0.105,
+          "min": -7.706,
+          "max": -7.42
+        },
+        "SUDV": {
+          "mean": -8.166,
+          "sd": 0.068,
+          "min": -8.225,
+          "max": -8.048
+        }
+      },
+      "four_species_mean": -8.171,
+      "four_species_sd": 0.023,
+      "mean_score_rank_min": 7,
+      "mean_score_rank_max": 7,
+      "mean_score_ranks_by_seed": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "all_5seeds_pass_top10_thresh": true
+    }
+  ]
+}
