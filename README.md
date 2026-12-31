@@ -1,98 +1,73 @@
-# Pan-Filovirus VP35 IID Virtual Screening Pipeline
+# Pan-Filovirus VP35 IID *In Silico* Drug-Repurposing Screen
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25736033.svg)](https://doi.org/10.5281/zenodo.25736033)
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--9685--0952-brightgreen.svg)](https://orcid.org/0009-0001-9685-0952)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+Code, raw docking outputs, sensitivity analyses, and audit logs for:
 
-**Author:** Nobuhisa Mizue (Independent Researcher, Tokyo, Japan)  
-**Preprint:** *An Auditable, AI-Agent-Assisted In Silico Screen for Pan-Filovirus VP35 Interferon-Inhibitory Domain Inhibitors Across Ebola, Marburg, Bundibugyo, and Sudan Viruses* (bioRxiv, forthcoming)
+> **An Auditable, AI-Agent-Assisted *In Silico* Screen for Pan-Filovirus VP35 Interferon-Inhibitory Domain Inhibitors Across Ebola, Marburg, Bundibugyo, and Sudan Viruses**  
+> Nobuhisa Mizue (ORCID: [0009-0001-9685-0952](https://orcid.org/0009-0001-9685-0952))
 
 ---
 
 ## Overview
 
-This repository contains the complete, auditable *in silico* drug-repurposing pipeline, scripts, structural inputs, raw scoring outputs, and protocol deviation logs for screening 2,149 standardized approved drugs (ChEMBL `max_phase=4`) against the Viral Protein 35 (VP35) Interferon-Inhibitory Domain (IID) across four filoviruses:
+This repository provides a pre-specified, auditable *in silico* screen of **2,149 standardized approved drugs** (ChEMBL `max_phase=4`, retrieved December 2026) against the conserved VP35 interferon-inhibitory domain (IID) small-molecule pocket across four filoviruses:
 
-* **Ebola virus (EBOV):** X-ray crystal structure (PDB `4IBB`, chain A; co-crystallized with GA017 / CCD `1DK`)
-* **Marburg virus (MARV):** X-ray crystal structure (PDB `4GH9`, apo RBD)
-* **Bundibugyo virus (BDBV):** AlphaFold model (`AF-B8XCM8-F1`; pocket mean pLDDT 91.8)
-* **Sudan virus (SUDV):** AlphaFold model (`AF-Q5XX07-F1`; pocket mean pLDDT 92.1)
+* **EBOV:** X-ray crystal structure PDB `4IBB` (chain A; co-crystallized with GA017 / CCD `1DK`)
+* **MARV:** X-ray crystal structure PDB `4GH9` (apo RBD; aligned to `4IBB` at 1.11 Å C-alpha RMSD)
+* **BDBV:** AlphaFold DB model `AF-B8XCM8-F1` (aligned at 0.80 Å C-alpha RMSD; pocket mean pLDDT 91.8)
+* **SUDV:** AlphaFold DB model `AF-Q5XX07-F1` (aligned at 0.78 Å C-alpha RMSD; pocket mean pLDDT 92.1)
 
-### Key Findings
-* **Setup Validation:** Redocking of GA017 into EBOV VP35 (`4IBB`) achieved a heavy-atom RMSD of **0.81 Å** (−6.53 kcal/mol; pass criterion ≤ 2.0 Å).
-* **Cross-Species Consensus:** Out of 2,149 approved drugs scored in all four receptors (AutoDock Vina 1.2.7, 22 Å grid box, `seed=42`), **83 consensus entries** ranked in the top 10% of every species.
-* **Top-10 Standout:** **Lumacaftor** (`CHEMBL2103870`, Rank 10 by worst cross-species percentile: 1.58%, mean score −8.17 kcal/mol) emerged as the smallest (MW 452.4 Da, 33 heavy atoms) and most ligand-efficient (**LE = 0.248**) candidate in the top 10.
-* **Geometric dsRNA Overlay:** Superposition onto the Reston VP35–dsRNA complex (PDB `3KS8`) showed zero van der Waals overlap between lumacaftor and dsRNA (minimum distance **10.30 Å** in protomer A; **14.73 Å** in protomer B), consistent with first-basic-patch (FBP)-side action.
-
-> **Disclaimer:** These *in silico* docking results are strictly hypothesis-generating and do not constitute evidence of antiviral efficacy. Experimental biophysical validation (e.g., SPR, ITC, or DSF with purified recombinant VP35 IID) is required to test or falsify these predictions.
+All docking runs were executed locally with **AutoDock Vina 1.2.7** (`seed = 42`, 22 × 22 × 22 Å grid box centered at `(1.637, 21.039, 1.327)`).
 
 ---
 
-## Repository Structure
+## Key Results Summary
 
-```text
-.
-├── README.md
-├── deviations.md                  # Authoritative protocol deviations log
-├── expected_inputs.json           # SHA-256 checksums for input structural files
-├── scripts/                       # Modular Python pipeline scripts
-│   ├── step0_inspect.py           # Input structure inspection & checksums
-│   ├── step1_validation.py        # GA017 redocking & pocket definition
-│   ├── step1_overlay.py           # Geometric overlay on Reston VP35-dsRNA (3KS8)
-│   ├── bdbv_pocket_plddt.py       # AlphaFold pocket pLDDT quality audit
-│   ├── step2_controls.py          # 17 positive/negative control benchmarks
-│   ├── step3_screen.py            # 3-virus ChEMBL library docking (Stage 1 & 2)
-│   ├── step4_triage.py            # Consensus filtering & ranking
-│   ├── step4_pose.py              # 3-virus pose contact & clash inspection
-│   ├── step5_sudan_fixed.py       # 4th species (SUDV) extension & 4-species ranking
-│   └── step6_pose4.py             # 4-species top-10 pose verification
-├── data/
-│   ├── step0_inspection.json
-│   ├── bdbv_plddt.json
-│   ├── step1_result.json
-│   ├── step1_overlay_metrics.json
-│   ├── step1_residue_mapping.csv
-│   ├── step1_close_pairs.csv
-│   ├── control_scores.csv
-│   ├── step2_result.json
-│   ├── step3_result.json
-│   ├── sudan_result.json
-│   ├── consensus4.csv             # Full 83-compound 4-species consensus table
-│   └── shortlist_poses4.json      # Top-10 pose contact & clash metrics
-├── structures/                    # Reference receptors & key overlay PDBs
-│   ├── 4IBB.pdb
-│   ├── 4GH9.pdb
-│   ├── 3KS8.pdb
-│   ├── AF-B8XCM8-F1.pdb
-│   ├── AF-Q5XX07-F1.pdb
-│   ├── step1_overlay_GA017_on_3KS8_A.pdb
-│   ├── step1_overlay_GA017_on_3KS8_B.pdb
-│   ├── step1_overlay_lumacaftor_on_3KS8_A.pdb
-│   └── step1_overlay_lumacaftor_on_3KS8_B.pdb
-└── figures/                       # Publication-ready 300 DPI figures
-    ├── fig1_screening_funnel_and_controls.png
-    └── fig2_top10_cross_species_and_le.png
+* **Setup Validation (Rule 1):** Redocking GA017 into EBOV `4IBB` achieved **0.81 Å heavy-atom RMSD** (−6.53 kcal/mol).
+* **Control Enrichment (Rule 2):** 7 of 9 co-crystallized EBOV VP35 binders ranked in the top 25% of the 2,149-compound library under Stage 1 conditions (`exhaustiveness = 8`; EF10% = 2.22, EF25% = 3.11).
+* **Four-Species Consensus:** **83 entries (82 unique parent drugs)** ranked in the top 10% across all four receptors (EBOV ≤ −7.249, MARV ≤ −7.016, BDBV ≤ −6.735, SUDV ≤ −6.813 kcal/mol).
+* **Top-10 Shortlist:** Led under the pre-specified worst-percentile rule by **midostaurin** (rank 1; worst 0.47%, mean −8.43 kcal/mol) and **zavegepant** (rank 2; worst 0.60%, mean −8.40 kcal/mol). **Lumacaftor** (rank 10; worst 1.58%, mean −8.17 kcal/mol) stands out as an exploratory priority candidate for its compact size (MW 452.4 Da, 33 heavy atoms) and highest ligand efficiency (**LE = 0.248**).
+* **Geometric dsRNA Overlay (PDB `3KS8`):** Neither lumacaftor (min distance **10.30 Å** in protomer A; **14.73 Å** in protomer B) nor GA017 (15.39 Å; 18.30 Å) shows van der Waals overlap with dsRNA under the rigid docking pose.
+* **Step 7 Sensitivity & Stage 2 Stability (`step7_sensitivity_and_sudv_stage2.py`):**
+  * **SUDV Stage 2 (`exhaustiveness = 32`):** All top-10 candidates reproduced Stage 1 SUDV scores within **−0.189 to +0.203 kcal/mol** (lumacaftor ΔSUDV = −0.093; midostaurin ΔSUDV = −0.004 kcal/mol), completing Stage 2 verification across all four species.
+  * **pH 7.4 Protonation Sensitivity (`exhaustiveness = 8`, RDKit SMARTS rules):** All top-10 candidates remained well beyond Stage 1 top-10% thresholds across all four receptors. Deprotonated **lumacaftor** (`q = −1`) maintained a four-species mean score of **−8.19 kcal/mol** (EBOV −8.45, MARV −8.36, BDBV −7.55, SUDV −8.41 kcal/mol) versus −8.17 kcal/mol neutral.
+
+---
+
+## Repository Contents
+
+### Scripts
+| Script | Purpose |
+| :--- | :--- |
+| `step0_inspect.py` – `step6_pose4.py` | Core screening pipeline: input inspection, GA017 redocking, control benchmarking, 2,149-drug Stage 1/2 docking across EBOV/MARV/BDBV/SUDV, pose contact checks, and Reston `3KS8` dsRNA geometric overlay. |
+| `step7_sensitivity_and_sudv_stage2.py` | Sensitivity analysis script: (A) SUDV Stage 2 re-docking (`exhaustiveness = 32`) for Top 10 consensus candidates; (B) pH 7.4 protonation sensitivity re-docking (`exhaustiveness = 8`, RDKit SMARTS rules) for Top 10 + GA017 across all 4 receptors. |
+
+### Key Output & Audit Files
+* `consensus4.csv` — Ranked four-species consensus hits (83 entries; 82 unique parent drugs).
+* `control_scores.csv` — Cross-species scores for 17 control compounds.
+* `step1_result.json`, `bdbv_plddt.json`, `step3_result.json`, `sudan_result.json`, `step1_overlay_metrics.json` — Raw structured JSON outputs for validation, pocket mappings/pLDDT, screening, and dsRNA overlay metrics.
+* `step7_sensitivity_results.json`, `step7_sudv_stage2.csv`, `step7_ph74_comparison.csv` — Raw outputs from Step 7 (SUDV Stage 2 reproducibility and pH 7.4 protonation sensitivity analysis).
+* `expected_inputs.json` — SHA-256 checksums for input integrity verification.
+* `deviations.md` — Transparent log of protocol deviations (including neutral-state library docking and fosnetupitant deduplication note).
+
+---
+
+## Reproducing Step 7 Sensitivity Analyses
+
+```bash
+# Requires Python 3.10+, RDKit, Meeko (or OpenBabel), and AutoDock Vina 1.2.7
+python step7_sensitivity_and_sudv_stage2.py
+
 ```
 
-*(Note: To keep repository size lightweight, the ~8,600 raw `.pdbqt` docking pose files and local `.venv` / Vina binaries are excluded from version control; all scores can be reproduced deterministically from the scripts using `seed = 42`.)*
+Outputs are written to `step7_output/` (`step7_sensitivity_results.json`, `step7_sudv_stage2.csv`, and `step7_ph74_comparison.csv`).
 
 ---
 
-## Reproducibility & Environment
+## Scope & Biosecurity Statement
 
-* **Docking Engine:** AutoDock Vina 1.2.7
-* **Python:** Python 3.12 (`biopython`, `rdkit`, `meeko`, `numpy`, `pandas`, `matplotlib`)
-* **Random Seed:** `42` (fixed across all docking runs)
-
-To verify input structure integrity before running scripts, compare local PDB files against the SHA-256 hashes recorded in `expected_inputs.json`.
-
----
-
-## Declarations
-
-* **Use of AI Tools:** AI agents assisted with workflow design, Python script generation, error tracing, and numerical auditing against raw JSON/CSV outputs. All docking calculations were executed locally, and the human author independently verified all results, tables, and scientific interpretations.
-* **Biosecurity Statement:** This repository contains *in silico* structure-based virtual screening scripts and data for approved small-molecule therapeutic repurposing against publicly available viral protein structures. It contains no protocols, sequences, or information related to pathogen synthesis, culturing, or gain-of-function modification.
+These *in silico* results are strictly hypothesis-generating and require direct biophysical validation (e.g., SPR, ITC, or DSF against purified recombinant VP35 IID proteins). This repository contains only computational virtual screening scripts and data for publicly available approved drugs and viral protein structures; it contains no protocols, sequences, or materials related to pathogen synthesis, culturing, or gain-of-function modification.
 
 ---
 
@@ -113,3 +88,4 @@ If you use the scripts, docking results, or audit logs from this repository, ple
   url          = {[https://doi.org/10.5281/zenodo.25736033](https://doi.org/10.5281/zenodo.25736033)}
 }
 
+```
